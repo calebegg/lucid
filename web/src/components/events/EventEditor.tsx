@@ -447,7 +447,7 @@ function EditorForm({
         )}
         {event ? (
           <p className="flex items-center gap-2 text-sm font-medium">
-            <span className="size-2.5 rounded-full" style={{ backgroundColor: colors.solid }} aria-hidden />
+            <span className="size-2.5 rounded-full" style={{ backgroundColor: colorsOf(calendarId).solid }} aria-hidden />
             <span className="sr-only">{t('event.calendar')}: </span>
             {calendar?.name ?? t('event.unknownCalendar')}
           </p>
