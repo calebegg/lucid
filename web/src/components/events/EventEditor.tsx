@@ -187,7 +187,7 @@ function EditorForm({
     name: ['allDay', 'recurrence', 'customRule', 'calendarId', 'startDate', 'startTime', 'endDate', 'endTime', 'startZone', 'endZone'],
   })
   const pending = create.isPending || update.isPending || updateOccurrence.isPending || updateFollowing.isPending
-  const colors = colorsOf(calendarId)
+  const colors = colorsOf(calendarId, event?.color)
   const calendar = calendars.find((c) => c.id === calendarId)
   const duration = formDuration({ allDay, startDate, startTime, endDate, endTime, startZone, endZone }, tz)
   // The start as far as it can be read: while its field holds text it couldn't read, the last one that

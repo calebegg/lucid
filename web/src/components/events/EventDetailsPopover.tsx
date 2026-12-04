@@ -66,7 +66,7 @@ function Details({ event, anchor }: { event: CalEvent; anchor: HTMLElement }) {
   const cancelScope = useRef<(() => void) | null>(null)
   const calendar = byId.get(event.calendarId)
   const readOnly = calendar?.readOnly ?? true
-  const colors = colorsOf(event.calendarId)
+  const colors = colorsOf(event.calendarId, event.color)
   const tz = useMemo(() => browserTimeZone(), [])
   const now = useMemo(() => new Date(), [])
   const title = eventTitle(event, t('event.untitled'))
